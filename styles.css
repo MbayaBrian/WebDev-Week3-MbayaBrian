@@ -1,0 +1,93 @@
+/* General Reset */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+  background-color: #f9f9f9;
+  color: #333;
+}
+
+/* Header and Navigation */
+.site-header {
+  background-color: #004466;
+  color: #fff;
+  padding: 20px;
+  text-align: center;
+}
+
+.site-header h1 {
+  margin: 0;
+}
+
+.nav-list {
+  list-style: none;
+  padding: 0;
+  margin: 15px 0 0;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.nav-list a {
+  text-decoration: none;
+  color: #fff;
+  font-weight: bold;
+}
+
+.nav-list a:hover {
+  text-decoration: underline;
+}
+
+/* Sections */
+main {
+  padding: 20px;
+}
+
+.intro {
+  background-color: #e0f7fa;
+  border: 2px solid #00acc1;
+  padding: 20px;
+  margin-bottom: 20px;
+}
+
+/* Cards Section */
+.cards {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.card {
+  background-color: #fff;
+  border: 2px solid #ccc;
+  padding: 15px;
+  margin: 10px 0;
+  flex: 1 1 250px;
+  box-shadow: 2px 2px 5px rgba(0,0,0,0.1);
+}
+
+.card h3 {
+  margin-top: 0;
+}
+
+.card button {
+  background-color: #004466;
+  color: #fff;
+  border: none;
+  padding: 10px 15px;
+  margin-top: 10px;
+  cursor: pointer;
+}
+
+.card button:hover {
+  background-color: #0077aa;
+}
+
+/* Footer */
+.site-footer {
+  background-color: #004466;
+  color: #fff;
+  text-align: center;
+  padding: 15px;
+  margin-top: 20px;
+}

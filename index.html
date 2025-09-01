@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CSS Basics & Box Model</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <h1>Welcome to My Styled Page</h1>
+    <nav>
+      <ul class="nav-list">
+        <li><a href="#">Home</a></li>
+        <li><a href="#">About</a></li>
+        <li><a href="#">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="intro">
+      <h2>Introduction</h2>
+      <p>This page demonstrates basic CSS styling and the box model. Headings, paragraphs, containers, and navigation are styled to show how margin, padding, borders, and background colors affect layout.</p>
+    </section>
+
+<div class="card">
+  <h3>Card One</h3>
+  <p>Each card is styled with consistent spacing and alignment to showcase CSS fundamentals.</p>
+  <button onclick="toggleText(this)">Read More</button>
+  <p class="more-text" style="display: none;">
+    Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+  </p>
+</div>
+
+<script>
+  function toggleText(button) {
+    const moreText = button.nextElementSibling;
+    if (moreText.style.display === "none") {
+      moreText.style.display = "block";
+      button.textContent = "Read Less";
+    } else {
+      moreText.style.display = "none";
+      button.textContent = "Read More";
+    }
+  }
+</script>
+
+<div class="card">
+  <h3>Card Two</h3>
+  <p>Each card is styled with consistent spacing and alignment to showcase CSS fundamentals.</p>
+  <button onclick="toggleText(this)">Read More</button>
+  <p class="more-text" style="display: none;">
+    Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+  </p>
+</div>
+
+<script>
+  function toggleText(button) {
+    const moreText = button.nextElementSibling;
+    if (moreText.style.display === "none") {
+      moreText.style.display = "block";
+      button.textContent = "Read Less";
+    } else {
+      moreText.style.display = "none";
+      button.textContent = "Read More";
+    }
+  }
+</script>
+
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; Week3 2025 CSS Assignment</p>
+  </footer>
+</body>
+</html>
